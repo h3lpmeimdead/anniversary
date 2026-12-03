@@ -26,10 +26,10 @@ document.addEventListener("DOMContentLoaded", function () {
                   <div class="card-body p-4" style="color: #333; max-height: 70vh; overflow-y: auto;">
                     <!-- Letter content with very explicit styling -->
                     <div style="color: #333; font-family: 'EB Garamond', serif; line-height: 1.7; padding: 0.5rem;">
-                      <h2 style="color: #333; margin-bottom: 1.5rem; font-weight: 600;">My Beloved Kayla,</h2>
+                      <h2 style="color: #333; margin-bottom: 1.5rem; font-weight: 600;">My Beloved bean,</h2>
                       <p style="color: #333; margin-bottom: 1rem;">Happy Anniversary!</p>
                       <p style="color: #333; margin-bottom: 1rem;">
-                        Time flies so fast—I can't believe today marks our one-year anniversary. As I sit here writing this, my heart is overflowing with love and gratitude for you. Every day with you is a blessing, and I'm constantly amazed by your kindness, your strength, and your beautiful heart.
+                        Time flies so fast—I can't believe today marks our two-year anniversary. As I sit here writing this, my heart is overflowing with love and gratitude for you. Every day with you is a blessing, and I'm constantly amazed by your kindness, your strength, and your beautiful heart.
                       </p>
                       <p style="color: #333; margin-bottom: 1rem;">
                         Being apart makes this even harder. I miss your hugs and kisses, the warmth of your presence beside me, the way we'd sit together in your living room, laughing and cuddling. I miss you.
@@ -46,7 +46,7 @@ document.addEventListener("DOMContentLoaded", function () {
                       <p style="color: #333; margin-bottom: 1rem;">
                         Here's to another year of love, laughter, and adventure together. I will love you forever and ever, my princess.
                       </p>
-                      <p style="font-style: italic; margin-top: 2rem; color: #333;">Forever yours,<br />Adlan</p>
+                      <p style="font-style: italic; margin-top: 2rem; color: #333;">Forever yours,<br />wotsit</p>
                     </div>
                   </div>
                 </div>

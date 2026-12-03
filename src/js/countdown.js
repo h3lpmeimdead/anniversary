@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", function () {
   const daysCountElement = document.getElementById("days-count");
 
   // Set your anniversary date
-  const anniversaryDate = new Date("2024-03-23"); // Change to your actual date
+  const anniversaryDate = new Date("2024-11-20"); // Change to your actual date
 
   function updateDaysCount() {
     const now = new Date();

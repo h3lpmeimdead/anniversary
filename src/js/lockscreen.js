@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Passcode handling
   let currentPasscode = "";
-  const correctPasscode = "2303"; // Set this to your significant date
+  const correctPasscode = "2010"; // Set this to your significant date
 
   numpadButtons.forEach((button) => {
     button.addEventListener("click", () => {

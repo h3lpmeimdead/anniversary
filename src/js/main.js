@@ -1,21 +1,21 @@
 document.addEventListener("DOMContentLoaded", function () {
   // Configuration with separate letter contents
   const config = {
-    anniversaryDate: "2024-03-23",
-    passcode: "2303",
+    anniversaryDate: "2024-11-20",
+    passcode: "2010",
     envelopeLetter: `<h2>Hii Princess!!,</h2>
         
         <p>Happy Anniversary!</p>
         
         <p>This is a quick note to let you know how much you mean to me. Please continue to the main part of your gift to see more!</p>
         
-        <p class="signature">With love,<br>Dlano</p>`,
+        <p class="signature">With love,<br>wotsit</p>`,
 
     // Keep this for reference but we won't use it to overwrite HTML content
-    mainLetter: `<h2>My Beloved Kayla,</h2>
+    mainLetter: `<h2>My Beloved bean,</h2>
                 <p>Happy Anniversary!</p>
                 <p>
-                  Time flies so fast—I can't believe today marks our one-year anniversary. As I sit here writing this, my heart is overflowing with love and gratitude for you. Every day with you is a blessing, and I'm constantly amazed by your kindness, your strength, and your beautiful heart.
+                  Time flies so fast—I can't believe today marks our two-year anniversary. As I sit here writing this, my heart is overflowing with love and gratitude for you. Every day with you is a blessing, and I'm constantly amazed by your kindness, your strength, and your beautiful heart.
                 </p>
                 <p>
                   Being apart makes this even harder. I miss your hugs and kisses, the warmth of your presence beside me, the way we'd sit together in your living room, laughing and cuddling. I miss you.
@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 <p>
                   Here's to another year of love, laughter, and adventure together. I will love you forever and ever, my princess.
                 </p>
-                <p class="signature">Forever yours,<br />Adlan</p>`,
+                <p class="signature">Forever yours,<br />wotsit</p>`,
   };
 
   // Global variables

@@ -2,23 +2,23 @@
 const galleryImages = [
   {
     src: "assets/images/photo1.jpg",
-    caption: "The first time you accompanied me to work!",
+    caption: "Our first date!",
   },
   {
     src: "assets/images/photo2.jpg",
-    caption: "Our first concert together :)",
+    caption: "Your favorite photobooth",
   },
   {
     src: "assets/images/photo3.jpg",
-    caption: "Our weekly trip to PIM hehe",
+    caption: "Our Japan trip",
   },
   {
     src: "assets/images/photo4.jpg",
-    caption: "Me nervous meeting your sister",
+    caption: "Staying at free homestay",
   },
   {
     src: "assets/images/photo5.jpg",
-    caption: "HUGGIEEESS",
+    caption: "Double chiikawa",
   },
 ];
 

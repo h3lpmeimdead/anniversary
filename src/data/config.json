@@ -6,6 +6,6 @@
     "clientSecret": "your_client_secret_here"
   },
   "music": {
-    "background": "assets/audio/background-music.mp3"
+    "background": "assets/audio/bgm.mp3"
   }
 }
